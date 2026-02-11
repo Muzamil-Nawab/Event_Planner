@@ -1,6 +1,6 @@
 import 'package:events_planner/model/entry_side_model.dart';
-import 'package:events_planner/entry_side/widgets/event_state_card_widget.dart';
-import 'package:events_planner/entry_side/widgets/status_lock_card.dart';
+import 'package:events_planner/door_keeper_side/widgets/event_state_card_widget.dart';
+import 'package:events_planner/door_keeper_side/widgets/status_lock_card.dart';
 import 'package:flutter/material.dart';
 // import 'widgets/status_lock_card.dart'; // Make sure this accepts totalIn/Out
 

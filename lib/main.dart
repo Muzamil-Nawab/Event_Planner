@@ -1,4 +1,4 @@
-import 'package:events_planner/entry_side/screens/entry_side_screen.dart';
+import 'package:events_planner/door_keeper_side/screens/entry_side_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
